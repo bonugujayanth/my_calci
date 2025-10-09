@@ -26,6 +26,16 @@ def divide(a, b):
     result = a / b
     print(f"Result: {result}")
     return result  # ✅ FIXED: Added return statement
+def power(a, b):
+    """Raise a to the power of b"""
+    return a ** b
+
+
+def square_root(a):
+    """Calculate square root of a"""
+    if a < 0:
+        raise ValueError("Cannot calculate square root of negative number")
+    return a ** 0.5
 
 
 # TODO: Students will add power, sqrt functions later
